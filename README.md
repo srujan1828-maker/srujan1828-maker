@@ -31,9 +31,9 @@ I'm an undergraduate computer science student interested in building practical s
 
 **Databases:** MySQL, Relational DBMS, Neo4j
 
-**Geospatial:** Sentinel-2, PlanetScope, CesiumJS
+**Geospatial:** Sentinel-2, Planetary Computer, CesiumJS
 
-**Security & Emerging Tech:** Application Security Analysis, Automated Vulnerability Scanning, Post-Quantum Cryptography, Algorand, x402
+**Security & Emerging Tech:** Application Security Analysis, Automated Vulnerability Scanning, Post-Quantum Cryptography
 
 **Developer Tools & Deployment:** Git, GitHub, GitHub Codespaces, Vercel, Render, CI/CD
 
@@ -45,12 +45,12 @@ I'm an undergraduate computer science student interested in building practical s
 
 | Project | Description |
 |---|---|
-| [LunaScope](https://github.com/srujan1828-maker/LunaScope) | A lunar exploration project focused on understanding and analyzing lunar terrain. |
-| [SatQuery](https://github.com/srujan1828-maker/SatQuery) | A geospatial application for exploring satellite imagery and Earth-observation data. |
-| [ECDAT](https://github.com/srujan1828-maker/ECDAT) | A project exploring cybersecurity and post-quantum cryptography concepts. |
-| [TaskEngine](https://github.com/srujan1828-maker/taskengine) | A software project focused on task-oriented workflows. |
-| [WebChat Bridge](https://github.com/srujan1828-maker/claude_route) | A browser-based bridge with a FastAPI backend and web dashboard. |
-| [Li-Fi Communication](https://github.com/srujan1828-maker/visible-light-communication-using-Lifi-with-LDR-Module) | A visible-light communication experiment using an LED transmitter and LDR receiver. |
+| [LunaScope](https://github.com/srujan1828-maker/LunaScope) | Lunar terrain and illumination analysis for exploring potential south-pole mission conditions. |
+| [SatQuery](https://github.com/srujan1828-maker/SAT_query) | Satellite-imagery analysis prototype with Earth-observation queries and experimental flood, crop, and environmental workflows. |
+| [ECDAT](https://github.com/srujan1828-maker/ECDAT) | Cryptographic discovery, risk analysis, crypto-agility, and post-quantum migration research toolkit. |
+| [OmniSync](https://github.com/srujan1828-maker/unc_project) | Cross-device workspace with file transfer, clipboard sharing, collaboration, and native companion clients. |
+| [WebChat Bridge](https://github.com/srujan1828-maker/claude_route) | Browser-based AI chat bridge with a FastAPI backend and web dashboard. |
+| [Li-Fi Communication](https://github.com/srujan1828-maker/visible-light-communication-using-Lifi-with-LDR-Module) | Visible-light communication experiment using an LED transmitter and LDR receiver. |
 
 ---
 
@@ -68,8 +68,8 @@ I'm an undergraduate computer science student interested in building practical s
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=srujan1828-maker&show_icons=true&theme=tokyonight&hide_border=true" alt="Srujan's GitHub statistics" />
-  <img src="https://streak-stats.demolab.com?user=srujan1828-maker&theme=tokyonight&hide_border=true" alt="Srujan's GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=srujan1828-maker&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img src="https://streak-stats.demolab.com?user=srujan1828-maker&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
